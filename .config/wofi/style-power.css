@@ -1,0 +1,63 @@
+@define-color primary #cba6f7;
+@define-color background #0f0f16;
+@define-color on-background #cdd6f4;
+@define-color on-primary #0f0f16;
+
+* {
+    font-family: "JetBrains Mono Nerd Font", "JetBrains Mono", monospace;
+    font-weight: 500;
+    font-size: 13px;
+    border-radius: 0px !important;
+}
+
+window {
+    margin: 0px;
+    padding: 0px;
+    border: 1px solid rgba(150, 150, 180, 0.25);
+    background-color: @background;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    width: 160px;
+    height: 208px;
+    anchor: top right;
+}
+
+#outer-box {
+    margin: 0px;
+    padding: 0px;
+    background-color: @background;
+}
+
+#inner-box {
+    margin: 0px;
+    padding: 4px;
+    border: none;
+    color: @on-background;
+    background-color: transparent;
+}
+
+#entry {
+    margin: 0;
+    padding: 8px 10px;
+    border: none;
+    background-color: transparent;
+    min-height: 48px;
+}
+
+#entry:selected {
+    background-color: @primary;
+    border-radius: 0px;
+}
+
+#entry:selected #text {
+    color: @on-primary;
+}
+
+#entry:hover {
+    background-color: rgba(120, 120, 170, 0.2);
+}
+
+#text {
+    color: @on-background;
+    font-weight: 500;
+}
+

@@ -9,13 +9,19 @@
   "margin-right": 5,
   "modules-left": ["hyprland/workspaces","hyprland/window"],
   "modules-center": ["clock"],
-  "modules-right": ["custom/vpn","pulseaudio","battery","bluetooth","backlight","network","custom/torstatus","memory","custom/cpugraph","tray"],
+  "modules-right": ["custom/vpn","pulseaudio","battery","bluetooth","backlight","network","custom/torstatus","memory","custom/cpugraph","tray","custom/power"],
 
    "custom/cpugraph": {
         "exec": "~/.config/waybar/cpu-graph.sh",
         "return-type": "json",
         "interval": 2,
         "format": "{}"
+    },
+
+    "custom/power": {
+     "format": "⏻",
+     "on-click": "~/.config/waybar/powermenu.sh",
+     "tooltip": false
     },
 
    "custom/vpn": {

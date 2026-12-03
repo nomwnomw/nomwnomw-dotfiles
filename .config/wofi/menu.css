@@ -142,3 +142,14 @@ window {
     background-color: transparent;
 }
 
+
+#custom-power {
+    color: @primary;
+    background-color: @background;
+    padding: 0 8px;
+    transition: color 0.15s ease-in-out;
+}
+#custom-power:hover {
+    color: @on-background;
+    background-color: rgba(203, 166, 247, 0.15);
+}
