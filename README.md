@@ -26,32 +26,3 @@ Clone into your home directory:
 git clone https://github.com/nomwnomw/hyprland-dotfiles.git
 cd hyprland-dotfiles
 ```
-
-Then symlink or copy the pieces you want, e.g.:
-
-```bash
-ln -s ~/hyprland-dotfiles/.zshrc ~/.zshrc
-ln -s ~/hyprland-dotfiles/.config/hypr ~/.config/hypr
-ln -s ~/hyprland-dotfiles/.config/waybar ~/.config/waybar
-ln -s ~/hyprland-dotfiles/.config/alacritty ~/.config/alacritty
-ln -s ~/hyprland-dotfiles/.config/wofi ~/.config/wofi
-```
-
-Or use [GNU Stow](https://www.gnu.org/software/stow/) if you prefer:
-
-```bash
-stow -t ~ .
-```
-
-## Dependencies
-
-Rough list of packages the setup expects (Arch/Artix package names):
-
-```
-hyprland waybar alacritty wofi zsh grim slurp wl-clipboard btop fastfetch
-```
-
-Adjust to your distro's packaging.
-
-
-
